@@ -1,0 +1,17 @@
+*Formatting Guidelines:*
+*Font:* Times New Roman
+*Font size:*
+- Body text: 12 pt.
+- Heading 1 (Chapter Headings): 16 pt, bold.
+- Heading 2 (Section headings): 14 pt, bold.
+- Heading 3 (Subsection headings): 13 pt, bold.
+- Heading 4: 12 pt, bold.
+- Heading 5: 12 pt, bold and italic. The use of Heading 5 is discouraged and should be limited to cases where it is genuinely necessary.
+*Line spacing:* 1.15
+*No other color than black and white no table filling
+*Text alignment:* Justify the main body text. Headings should be left-aligned.
+*Margins:* Use 1-inch margins on all sides
+*Paragraph spacing:* Use "Add/Remove Space before/after Paragraph" option for consistent spacing between paragraphs. Avoid using multiple blank lines to create spacing.
+*Page numbering:* Use lowercase Roman numerals for Preliminary pages, while the main report should use Arabic numerals, starting from Chapter 1.
+*Page breaks:* Each chapter must start on a new page. Add a page break after each chapter.
+*Table and Figures:* Table captions must be placed above the respective tables while Figure captions must be placed below the respective figures. All tables and figures must be numbered chapter-wise. Every table and figure must be explicitly referenced in the main text. Add list of figures after the table of content.
