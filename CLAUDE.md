@@ -169,6 +169,7 @@ npm test          # Run the Vitest unit tests (src/lib/*.test.ts)
 ### Authentication and access control
 
 - Email/password sign-in and account creation through Supabase Auth (`src/screens/AuthScreen.tsx`, `utils/supabase/*`).
+- Google and GitHub sign-in through Supabase OAuth (`signInWithOAuth` in `AuthScreen.tsx`, finished by `app/auth/callback/route.ts`). The providers must be enabled in the Supabase dashboard.
 - Email confirmation callback and role-based redirect (`app/auth/callback/route.ts`, `app/auth/redirect/page.tsx`).
 - Password reset/update UI (`app/auth/update-password/page.tsx`).
 - Dashboard protection and admin-route protection in the proxy (`proxy.ts`, `utils/supabase/middleware.ts`).
@@ -387,7 +388,7 @@ Relationships:
 - **No explicit provider timeout on most OpenRouter calls:** the speech route has a timeout, but the embedding, generation, and evaluation fetches do not define equivalent abort behavior.
 - **RAG assumptions:** embeddings are hard-coded to 1,536 dimensions and require a compatible provider/model; generated questions are stored with a minimal concept rubric based on the generated topic.
 - **User-facing copy overstates some behavior:** the UI labels document storage as a "RAG knowledge graph," while the implementation is a document/chunk/vector similarity pipeline, not a graph model.
-- **Potential stale documentation:** older design/improvement notes describe Google/GitHub/Twitter login, adaptive interviews, timers, richer analytics, and broader admin functions, but these are not confirmed by the current code and are therefore not listed as implemented.
+- **Potential stale documentation:** older design/improvement notes describe Twitter login, adaptive interviews, timers, richer analytics, and broader admin functions, but these are not confirmed by the current code and are therefore not listed as implemented.
 
 ## 11. Testing and Deployment
 
